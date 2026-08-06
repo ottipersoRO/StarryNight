@@ -9,7 +9,7 @@ WIDTH, HEIGHT = 2592, 1944
 
 CONTROLS = {
     "auto_exposure": 1,                 # 1 = manual
-    "exposure_time_absolute": 300,      # <-- BASELINE BRIGHTNESS: change here only
+    "exposure_time_absolute": 120,      # <-- BASELINE BRIGHTNESS: change here only
     "gain": 1,                          # keep low (gain amplifies noise)
     "white_balance_automatic": 0,
     "white_balance_temperature": 4600,
