@@ -1,15 +1,2 @@
-# captured images / data — never commit these
-*.png
-*.jpg
-*.jpeg
-*.raw
-cv_*
-firstframe*
-
-# python
 __pycache__/
 *.pyc
-.venv/
-
-# os
-.DS_Store
